@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261203/sundalamoonron-ux/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/sundalamoonron-ux/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-One-page newspaper front page summing up Thursday 3 December 2026's world news: Kim Jong Un's state visit to China ends, Maria Ressa testifies at the ICC, France forces its budget through, Lithuania guards the Kaliningrad border, the UAE quits the Sudan talks, US peace envoys brief the Senate, and Thaksin's acquittal is upheld. Drawn entirely in code (pure Python standard library, hand-rolled 5x7 bitmap font, deterministic PNG writer) — no network, no clock, no randomness.
+One-page newspaper front page summing up Thursday 3 December 2026's world news — v2, rebuilt after auditing the live top 3 (31 stories: 13 drawn scenes + 18 in brief, a numbers strip, a world map with pins, a named source and status badge on every story, and an excluded-strip proving date discipline). Leads: the Kyiv shopping-mall drone strike, November crossing the 2°C mark for the first time, and India's upper house backing the 550-to-850-seat bill — plus the Europa Clipper flyby, the Nepal flood toll, Kim's China visit, and more. Drawn entirely in code (pure Python standard library, hand-rolled 5x7 bitmap font, deterministic PNG writer) — no network, no clock, no randomness.
 
 ## Run it
 
